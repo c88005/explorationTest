@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Survival Test 0.1s P2P</title>
+	<link rel="icon" type="image/png" href="res/app_icon.png">
+</head>
+<body>
+	<link rel="stylesheet" href="style.css">
+    <button onclick="move()">Walk Further</button>
+    <button onclick="scavange()">Scavange</button>
+    <button onclick="toggleList()">See Inventory</button>
+	<h3 id="stats"></h3>
+	<h3 id="scavangeOrUse"></h3>
+	<ul id="scrollable-list" class="custom-list">
+		<li data-warmth=10 data-coldtolerance=0 data-heal=10>Snack Bar</li>
+		<li data-warmth=1000 data-coldtolerance=0 data-heal=0>Hand Warmer</li>
+	</ul>
+	<h2 id="mainMessage">Arrival</h2>
+    <script src="script.js"></script>
+</body>
+</html>

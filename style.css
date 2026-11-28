@@ -1,0 +1,115 @@
+:root {
+  --bg-image: url('res/hill.jpg');
+}
+
+.hidden {
+  display: none !important;
+}
+
+.custom-list {
+	list-style: none;           /* Removes bullet points */
+	padding: 0;
+	margin: 0;
+	width: 220px;
+	max-height: 150px;          /* Triggers scrollbar when list is taller than 150px */
+	overflow-y: auto;
+	border: 0;
+	line-height: 1.5;
+	font-size: 80%;
+	text-align: center;
+	color: white;
+	text-shadow: 1px 1px 1px black;
+	background-color: black;
+	position: absolute;
+	margin: 0;
+    left: 50%;
+	transform: translate(-50%, 0);
+}
+
+.custom-list li {
+	padding: 10px 14px;
+	cursor: pointer;            /* Shows hand pointer on hover */
+	border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.custom-list li:hover {
+	background-image: linear-gradient(
+		to top,
+		rgb(0 0 0 / 0.2),
+		rgb(255 255 255 / 0.25) 0%,
+		transparent
+	);
+}
+
+/* Highlights the currently chosen item */
+.custom-list li.selected {
+	background-image: linear-gradient(
+		to top,
+		rgb(0 0 0 / 0.2),
+		rgb(255 255 255 / 0.5) 0%,
+		transparent
+	);
+}
+
+
+button {
+	border: 0;
+	line-height: 1.5;
+	font-size: 80%;
+	text-align: center;
+	color: white;
+	text-shadow: 1px 1px 1px black;
+	background-color: black;
+	
+}
+button:hover {
+	background-image: linear-gradient(
+		to top,
+		rgb(0 0 0 / 0.2),
+		rgb(255 255 255 / 0.25) 0%,
+		transparent
+	);
+}
+
+button:active {
+  background-image: linear-gradient(
+		to top,
+		rgb(0 0 0 / 0.2),
+		rgb(255 255 255 / 0.5) 0%,
+		transparent
+	);
+}
+
+	
+body {
+	font-family: "Arial";
+	margin: 0;
+	color: white;
+	font-size: 150%;
+	text-align: center;
+	text-shadow: 1px 1px 1px black;
+}
+
+h2 {
+	position: absolute;
+	margin: 0; 
+	top: 50%;
+    left: 50%;
+	color: black;
+	font-weight: normal;
+	text-shadow: 0px 0px 0px black;
+	font-size: 150%;
+	text-align: center;
+	transform: translate(-50%, -50%);
+}
+html, body {
+	margin: 0;
+	padding: 0;
+	overflow: hidden;
+	width:  100%;
+	height: 100%;
+	background-image: var(--bg-image);
+	background-size: 100% 100%;     /* Scales image to fill screen */
+	background-position: center;  /* Keeps image centered */
+	background-repeat: no-repeat; /* Prevents tiling */
+}
